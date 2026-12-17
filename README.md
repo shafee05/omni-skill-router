@@ -2,7 +2,7 @@
 
 One universal skill. One command. Your AI selects the best skill and tools itself, builds the thing, verifies it, and reports the result.
 
-By **Mohammad Shafee**. Covers 117 routed skills across five domains: web design and frontend, video and media, AI agents and automation, content, growth and documents, and trading analysis and code quality.
+By **Mohammad Shafee**. Covers 118 routed skills across five domains: web design and frontend, video and media, AI agents and automation, content, growth and documents, and trading analysis and code quality.
 
 ## Use it
 
@@ -36,7 +36,7 @@ Any other AI (ChatGPT, Gemini, Copilot and similar): paste the contents of SKILL
 ## What is inside
 
 - SKILL.md: the router. Classification, selection rules, safety rules, quality bar.
-- references/00-routing-index.md: all 117 skills mapped to their domain.
+- references/00-routing-index.md: all 118 skills mapped to their domain.
 - references/01-web-design.md: websites, UI, motion, 3D, React, deployment.
 - references/02-video-media.md: shorts, reels, explainers, thumbnails, voice, captions.
 - references/03-ai-agents.md: agents, research, RAG, workflows, evaluation.
@@ -52,7 +52,7 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 
 ## Version
 
-1.0.1, 17 December 2026. Synced with Webcraft Atelier references 01-25 live. Reelforge Studio, Agentcore Nexus, Growthkit Compass and Traderlab Quant join on their scheduled weeks, and this repo updates the same day each one uploads.
+1.1.0, 17 December 2026. Added minimal-premium-animations-50: 50 minimal elegant premium motion animations, real 3D maths, physics and occlusion, crisp text, no AI slop. Synced with Webcraft Atelier references 01-25 live. Reelforge Studio, Agentcore Nexus, Growthkit Compass and Traderlab Quant join on their scheduled weeks, and this repo updates the same day each one uploads.
 
 ## Author
 
