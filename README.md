@@ -44,6 +44,7 @@ Any other AI (ChatGPT, Gemini, Copilot and similar): paste the contents of SKILL
 - references/05-trading-code.md: market analysis, risk, code review, tests.
 - references/06-tool-selection.md: choosing tools by capability, fallbacks, sign-in safety.
 - references/07-verification.md: done means verified, honest reporting.
+- references/08-sync-status.md: which batch skill repos are live, and the rule that this router updates with every batch upload.
 
 ## Rules built in
 
@@ -51,7 +52,7 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 
 ## Version
 
-1.0.0, December 2026.
+1.0.1, 17 December 2026. Synced with Webcraft Atelier references 01-25 live. Reelforge Studio, Agentcore Nexus, Growthkit Compass and Traderlab Quant join on their scheduled weeks, and this repo updates the same day each one uploads.
 
 ## Author
 

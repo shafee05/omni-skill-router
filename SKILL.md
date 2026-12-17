@@ -32,6 +32,7 @@ Trading and code quality, references/05-trading-code.md. Market analysis, risk, 
 Full index of all 117 routed skills, references/00-routing-index.md.
 Tool selection rules, references/06-tool-selection.md.
 Verification and honesty rules, references/07-verification.md.
+Sync status with the five batch skill repos, references/08-sync-status.md. When a batch repo is live, its detailed references extend the domain summary here.
 
 ## Selection rules
 
