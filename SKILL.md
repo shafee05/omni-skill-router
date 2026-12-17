@@ -29,7 +29,7 @@ Video and media, references/02-video-media.md. Shorts, reels, explainers, editin
 AI agents and automation, references/03-ai-agents.md. Agents, research, RAG, workflows, multi-agent work, LLM tools, planning, evaluation.
 Content, growth and documents, references/04-content-growth.md. Writing, SEO, social posts, career documents, PDF, Word, slides, spreadsheets, Android, testing, debugging.
 Trading and code quality, references/05-trading-code.md. Market analysis, risk, entry and exit planning, stock research, code review, simplification, tests.
-Full index of all 118 routed skills, references/00-routing-index.md.
+Full index of all 119 routed skills, references/00-routing-index.md.
 Tool selection rules, references/06-tool-selection.md.
 Verification and honesty rules, references/07-verification.md.
 Sync status with the five batch skill repos, references/08-sync-status.md. When a batch repo is live, its detailed references extend the domain summary here.
