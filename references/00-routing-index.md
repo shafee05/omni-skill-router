@@ -1,4 +1,4 @@
-# Routing index — all 117 skills
+# Routing index — all 118 skills
 
 Copyright (c) 2026 Mohammad Shafee.
 
@@ -32,7 +32,7 @@ Find the task keyword, open that domain reference, follow its workflow. One prim
 24. deploy-verify-live
 25. verify_live_site_after_build
 
-## Video and media (25) — 02-video-media.md
+## Video and media (26) — 02-video-media.md
 
 1. arena-ai
 2. claude-shorts
@@ -59,6 +59,7 @@ Find the task keyword, open that domain reference, follow its workflow. One prim
 23. telegram_inline_button_taps
 24. buff
 25. claude-code-game-studios
+26. minimal-premium-animations-50
 
 ## AI agents and automation (25) — 03-ai-agents.md
 
@@ -136,4 +137,4 @@ Find the task keyword, open that domain reference, follow its workflow. One prim
 19. trader-scanner
 20. trader-timemachine
 
-Total routed skills: 117.
+Total routed skills: 118.
