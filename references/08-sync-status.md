@@ -4,7 +4,7 @@ Copyright (c) 2026 Mohammad Shafee.
 
 This router is updated every time a batch skill repo is uploaded or improved, so the universal skill always matches the detailed skills behind it.
 
-Web design and frontend: Webcraft Atelier, live at https://github.com/shafee05/skill-webcraft-atelier with references 01-25 complete on 17 Dec 2026. Final polish and verification on 18 Dec 2026. Domain summary in 01-web-design.md.
+Web design and frontend: COMPLETE. Webcraft Atelier, live at https://github.com/shafee05/skill-webcraft-atelier with references 01-25, final polish and verification done 18 Dec 2026. Domain summary in 01-web-design.md.
 Video and media: minimal-premium-animations-50 added 17 Dec 2026, routed in 02-video-media.md, total routed skills 119. Reelforge Studio, scheduled 26 Dec 2026 to 1 Jan 2027, repo skill-reelforge-studio. Until it is live, route with 02-video-media.md.
 AI agents and automation: Agentcore Nexus, scheduled 9-15 Jan 2027, repo skill-agentcore-nexus. Until it is live, route with 03-ai-agents.md.
 Content, growth and documents: Growthkit Compass, scheduled 23-29 Jan 2027, repo skill-growthkit-compass. Until it is live, route with 04-content-growth.md.

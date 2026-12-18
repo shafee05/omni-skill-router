@@ -52,6 +52,7 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 
 ## Version
 
+1.2.1, 18 December 2026. Webcraft Atelier complete: references 01-25 polished and verified live at https://github.com/shafee05/skill-webcraft-atelier, web domain summary updated.
 1.2.0, 17 December 2026. Added skill-spector: NVIDIA SkillSpector scan before installing any skill, static --no-llm first.
 1.1.0, 17 December 2026. Added minimal-premium-animations-50: 50 minimal elegant premium motion animations, real 3D maths, physics and occlusion, crisp text, no AI slop. Synced with Webcraft Atelier references 01-25 live. Reelforge Studio, Agentcore Nexus, Growthkit Compass and Traderlab Quant join on their scheduled weeks, and this repo updates the same day each one uploads.
 
