@@ -13,3 +13,5 @@ Trading and code quality: Traderlab Quant, scheduled 6-12 Feb 2027, repo skill-t
 Update rule: after each batch upload day, refresh this file with what went live, fold any new rule from that batch into its domain summary, bump the version in README.md, install-test, and commit to https://github.com/shafee05/omni-skill-router the same day.
 
 SkillSpector added 17 Dec 2026, routed AI agents, total 119. Omni v1.2.0 live on GitHub.
+
+gsap-official + motion-explainer-reels added 18 Dec 2026, total 121. Omni v1.3.0 live on GitHub.
