@@ -2,7 +2,7 @@
 
 One universal skill. One command. Your AI selects the best skill and tools itself, builds the thing, verifies it, and reports the result.
 
-By **Mohammad Shafee**. Covers 119 routed skills across five domains: web design and frontend, video and media, AI agents and automation, content, growth and documents, and trading analysis and code quality.
+By **Mohammad Shafee**. Covers 121 routed skills across five domains: web design and frontend, video and media, AI agents and automation, content, growth and documents, and trading analysis and code quality.
 
 ## Use it
 
@@ -36,7 +36,7 @@ Any other AI (ChatGPT, Gemini, Copilot and similar): paste the contents of SKILL
 ## What is inside
 
 - SKILL.md: the router. Classification, selection rules, safety rules, quality bar.
-- references/00-routing-index.md: all 119 skills mapped to their domain.
+- references/00-routing-index.md: all 121 skills mapped to their domain.
 - references/01-web-design.md: websites, UI, motion, 3D, React, deployment.
 - references/02-video-media.md: shorts, reels, explainers, thumbnails, voice, captions.
 - references/03-ai-agents.md: agents, research, RAG, workflows, evaluation.
@@ -53,6 +53,7 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 ## Version
 
 1.2.1, 18 December 2026. Webcraft Atelier complete: references 01-25 polished and verified live at https://github.com/shafee05/skill-webcraft-atelier, web domain summary updated.
+1.3.0, 18 December 2026. Added gsap-official (official GSAP 8-skill pack, authored equivalent) + motion-explainer-reels (Motion Skills explainer/reels/kinetic packs, authored equivalent). SkillSpector SAFE both.
 1.2.0, 17 December 2026. Added skill-spector: NVIDIA SkillSpector scan before installing any skill, static --no-llm first.
 1.1.0, 17 December 2026. Added minimal-premium-animations-50: 50 minimal elegant premium motion animations, real 3D maths, physics and occlusion, crisp text, no AI slop. Synced with Webcraft Atelier references 01-25 live. Reelforge Studio, Agentcore Nexus, Growthkit Compass and Traderlab Quant join on their scheduled weeks, and this repo updates the same day each one uploads.
 
