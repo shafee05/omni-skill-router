@@ -15,3 +15,5 @@ Update rule: after each batch upload day, refresh this file with what went live,
 SkillSpector added 17 Dec 2026, routed AI agents, total 119. Omni v1.2.0 live on GitHub.
 
 gsap-official + motion-explainer-reels added 18 Dec 2026, total 121. Omni v1.3.0 live on GitHub.
+reel-studio-kit added 18 Dec 2026, total 122. Omni v1.3.1 live on GitHub.
+explainer-video-templates added 19 Dec 2026, total 123. Omni v1.3.2 live on GitHub.
