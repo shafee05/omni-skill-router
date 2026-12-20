@@ -1,6 +1,6 @@
 ---
 name: omni-skill-router
-description: Universal skill router covering web design, video creation, AI agents, content and growth, documents, trading analysis and code quality. Use for any task when the user says Omni, use the best skill, pick the right tool, or gives one command and expects the AI to choose the workflow, tools and verification itself.
+description: Premium universal skill router covering 209 skills across web design, premium video, AI agents, content and growth, documents, trading analysis, games and code quality, with locked colour systems and a full tool registry. Use for any task when the user says Omni, use the best skill, pick the right tool, or gives one command and expects the AI to choose the workflow, tools and verification itself.
 ---
 
 Copyright (c) 2026 Mohammad Shafee. This skill is an original work by Mohammad Shafee.
@@ -29,7 +29,10 @@ Video and media, references/02-video-media.md. Shorts, reels, explainers, editin
 AI agents and automation, references/03-ai-agents.md. Agents, research, RAG, workflows, multi-agent work, LLM tools, planning, evaluation.
 Content, growth and documents, references/04-content-growth.md. Writing, SEO, social posts, career documents, PDF, Word, slides, spreadsheets, Android, testing, debugging.
 Trading and code quality, references/05-trading-code.md. Market analysis, risk, entry and exit planning, stock research, code review, simplification, tests.
-Full index of all 123 routed skills, references/00-routing-index.md.
+Full index of all 209 routed skills, references/00-routing-index.md.
+Premium video system, references/09-premium-video-system.md. Read for every video task.
+Colour systems, references/10-colour-systems.md. Read before any visual work.
+Tool registry, references/11-tool-registry.md. Every tool category, when to pick it, free fallback, legitimate installation.
 Tool selection rules, references/06-tool-selection.md.
 Verification and honesty rules, references/07-verification.md.
 Sync status with the five batch skill repos, references/08-sync-status.md. When a batch repo is live, its detailed references extend the domain summary here.
@@ -50,8 +53,8 @@ No fake numbers, fake reviews, fake proof or invented results. Label sample and 
 Financial content is education and analysis with risk stated. Never promise profit. The user places their own trades.
 Publish, post, send or deploy only when the user asked for that exact action. Preparing is not permission to publish.
 
-## Quality bar
+## Premium quality gate
 
-The result must work in any AI: plain Markdown, no tool-specific commands, no broken references, no dependency on one vendor.
-Every deliverable gets a verification gate from its domain reference. If verification cannot run, say exactly what remains unchecked.
-Prefer one finished file over five partial files. Prefer a working simple version over an impressive broken one.
+Nothing normal, simple or basic ships. Every deliverable is professional and premium: real depth, shadow, light and reflection where visual; exact words, numbers and names where written; measured evaluation where automated. Learn the exact mistake from every correction, what is correct, what the owner likes and what audiences actually respond to, and never repeat a corrected mistake. By the third generation of anything, deliver the final product directly from the corrected standard, not a fresh draft needing the same corrections. Preview first for redesigns, videos and public visual work: actual screenshot or render, owner approval, then build, deploy or post. Verify before sharing anything carrying the owner's model or brand: no mistake, perfect animation, real movement never sliding stills, face locked, different expressions and looks per beat.
+
+The result must work in any AI: plain Markdown, standard frontmatter, no broken references, no dependency on one vendor. Every deliverable gets its domain verification gate; if verification cannot run, say exactly what remains unchecked. Prefer one finished file over five partial files, and a working premium version over an impressive broken one.
