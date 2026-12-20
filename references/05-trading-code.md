@@ -1,11 +1,11 @@
-# Trading analysis and code quality
+# Trading analysis, games and code quality
 
 Copyright (c) 2026 Mohammad Shafee.
 
-Use for market analysis, stock research, risk planning, code review, simplification and tests.
+Use for market analysis, stock and gold research, risk planning, game building, code review, simplification and tests.
 
-Trading workflow: state the timeframe, thesis, invalidation level and maximum loss before any entry idea. Separate facts, indicators and opinion. Check liquidity, news risk and position size. Risk rules come before return hopes. No guaranteed tips, no borrowed-money trades, no averaging into a broken thesis. The user places their own trades. Record the plan and review the outcome against the plan, not against hope.
+Trading: timeframe, thesis, invalidation and maximum loss stated before any entry idea. Facts, indicators and opinion separated. Liquidity, news risk and position size checked. Quotes verified for source and timestamp freshness before any alert or state change; a stale substitute quote is never used. Risk rules before return hopes, no guaranteed tips, no borrowed-money trades, the owner places their own trades, and outcomes are reviewed against the plan.
 
-Code workflow: understand before changing, smallest change that fixes the cause, delete before adding, name things plainly, test the behaviour that changed. Review for correctness, security, error paths and readability in that order.
+Code and games: understand before changing, smallest complete solution, reuse before inventing, delete before adding, plain names, tests for changed behaviour, review for correctness, security, error paths and readability in that order. Games are visuals-first with owner approval before building, real movement never sliding stills, and performance verified on the target device.
 
-Verify: data timestamps are current, calculations are recomputed, tests pass, and the risk statement is present in every trading output.
+Verify: timestamps current, calculations recomputed, tests passing, risk statement present in every trading output, and no secret or key in any file.

@@ -1,11 +1,9 @@
-# Content, growth and documents
+# Content, growth, documents and life operations
 
 Copyright (c) 2026 Mohammad Shafee.
 
-Use for writing, SEO, social content, career documents, PDF, Word, slides, spreadsheets, Android basics, testing and debugging.
+Use for writing, SEO, social content, career documents, PDF, Word, slides, spreadsheets, commerce, travel, health organisation and daily operations. Premium means reader-first, exact and verified, never filler.
 
-Workflow: name the reader and the one action the piece should cause. Hook first, proof second, detail third, call to action last. Write in the reader's words, short sentences, no filler. SEO pages answer one search intent completely, with honest titles and internal links. Documents keep one style system: headings, spacing, tables and page numbers consistent. Spreadsheets separate inputs, calculations and outputs, and every formula is checked against a hand calculation. Debugging reproduces first, isolates second, fixes third, and adds a test so it stays fixed.
+Name the reader and the one action the piece should cause. Hook first, proof second, detail third, call to action last. Short sentences, real numbers from real runs, honest titles, no fake proof, reviews or results. SEO answers one search intent completely with internal links. Social work is reference-first: study what people respond to, recreate the technique originally, never re-upload another creator's work. Documents keep one style system, editable text, separate replaceable images, no overlap on any page or slide, verified by rendering. Spreadsheets separate inputs, calculations and outputs, formulas checked by hand. Mail is verified at the recipient, attachment and sent copy. Bookings, shopping and reservations compare full delivered cost and terms before any commitment, and money moves only on the owner's explicit approval.
 
-Tools: document editor for final files, spreadsheet for numbers, search for current facts, browser for live checks. Keep one master file and export copies, never edit exports.
-
-Verify: read the final file as the reader, check links, numbers, dates, names and attachments. For mail, verify recipient, subject, attachment and the sent copy. For posts, verify the live link after publishing.
+Verify by reading the final artefact as its audience, checking links, names, dates, numbers and attachments, and confirming the live link after publishing.
