@@ -40,7 +40,7 @@ Sync status with the five batch skill repos, references/08-sync-status.md. When 
 ## Selection rules
 
 Pick the most specific skill that matches the deliverable, not the broadest. A thumbnail task is video media, not web design. A resume is content and documents, not agents. A trading question is analysis and risk, never a guaranteed tip.
-For visual/premium work (video, image, poster, 3D, animation, website), after routing run premium-skill-set-composer: it decomposes the deliverable into roles and picks the exact set of installed skills, one owner per role, conflicts resolved — never settle for a single skill.
+For visual/premium work (video, image, poster, 3D, animation, website), after routing run rolemesh: it decomposes the deliverable into roles and picks the exact set of installed skills, one owner per role, conflicts resolved — never settle for a single skill.
 Combine at most two domains. More than two means the task should be split into steps, done in order.
 When the user names a tool, use that tool. When they name an outcome only, choose freely and do not ask permission for ordinary tool choices.
 Ask the user only when a missing fact changes the deliverable, money will be spent, something will be published or sent to another person, or data will be deleted. Everything else, decide and proceed.

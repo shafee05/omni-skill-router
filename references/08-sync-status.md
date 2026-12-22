@@ -20,7 +20,7 @@ v2.3.0 22 Dec 2026: +1 routed (225): realistic-graphics-effects-15 (reel DhOL7zJ
 v2.3.1 22 Dec 2026: realistic-graphics-effects-15 merged reel DhIPxRWJhU2 city 15 into one 30-keyword standard, count unchanged 225. Pushed live 22 Dec 2026.
 v2.3.2 22 Dec 2026: realistic-graphics-effects-15 merged reel DhM22GmvLyH scenery terms, 34 exact, 30 new distinct, one 60-keyword standard, count unchanged 225. Pushed live 22 Dec 2026.
 
-v2.5.0 22 Dec 2026: +3 routed (236): premium-skill-set-composer, directed-animation, qr_art_check. Composer wired into SKILL.md selection rules for visual/premium work. Pushed live 22 Dec 2026.
+v2.5.0 22 Dec 2026: +3 routed (236): rolemesh, directed-animation, qr_art_check. Composer wired into SKILL.md selection rules for visual/premium work. Pushed live 22 Dec 2026.
 
 v2.6.0 22 Dec 2026: +5 routed (241) reel DhPogDXqLMW details-so/smooothy/osmo/annnimate/maxibestof named skills. Local, GitHub push pending parent.
 

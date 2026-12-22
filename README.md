@@ -4,7 +4,7 @@ One universal skill. One command. Your AI selects the best skill and tools itsel
 
 By **Mohammad Shafee**. Covers 241 routed skills, 182 custom and 59 built-in, across five domains: web design, motion and frontend; premium video and media; AI agents, research and automation; content, growth, documents and life operations; trading analysis, games and code quality. Includes the premium video system, every locked colour system and the full tool registry, so one command produces professional, premium work, never basic output.
 
-Pairs with [Premium Skill Set Composer](https://github.com/shafee05/premium-skill-set-composer): Omni routes the task, Composer builds the exact multi-skill set.
+Pairs with [Rolemesh](https://github.com/shafee05/rolemesh): Omni routes the task, Composer builds the exact multi-skill set.
 
 ## Use it
 
@@ -61,7 +61,7 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 
 2.6.0, 22 December 2026. Added reel DhPogDXqLMW five named website-design skills: details-so-design-references, smooothy-slider-motion, osmo-supply-interactions, annnimate-gsap-components, maxibestof-color-palettes; 241 routed. Paid libraries technique-only, no code extracted. Local update, GitHub push pending.
 
-2.5.0, 22 December 2026. Added premium-skill-set-composer (exact multi-skill set per task, one owner per role, composer script + self-test), directed-animation and qr_art_check; 236 routed.
+2.5.0, 22 December 2026. Added rolemesh (exact multi-skill set per task, one owner per role, composer script + self-test), directed-animation and qr_art_check; 236 routed.
 
 2.3.0, 22 December 2026. Added realistic-graphics-effects-15 (reel DhOL7zZJbC-, 15 named effects, game + video realistic standard); 225 routed.
 2.3.1, 22 December 2026. Merged reel DhIPxRWJhU2 city/architecture 15 into realistic-graphics-effects-15: one 30-keyword standard, overlap map; 225 routed.

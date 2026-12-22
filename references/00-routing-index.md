@@ -175,7 +175,7 @@ Counts: 182 custom skills, 59 built-in skills, 241 routed in total, including om
 46. usage-limit-reducer
 47. using-superpowers
 48. wide-research
-49. premium-skill-set-composer — after routing, compose the exact multi-skill set (one owner per role) for video/image/poster/3D/website work; run its scripts/compose.py
+49. rolemesh — after routing, compose the exact multi-skill set (one owner per role) for video/image/poster/3D/website work; run its scripts/compose.py
 
 ## Content, growth, documents and life operations (04-content-growth.md) — 53 skills
 
