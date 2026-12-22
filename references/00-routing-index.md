@@ -4,9 +4,9 @@ Copyright (c) 2026 Mohammad Shafee.
 
 Inventoried 20 Dec 2026 from the installed custom and built-in skill folders. Every skill present is routed by name below. Routing is by deliverable: pick the most specific skill, read its domain reference, and follow the premium quality gate in SKILL.md. Skill names are listed for routing only; third-party skill text, code and assets are not reproduced here and remain under their owners' licences. Install third-party skills and tools from their official sources; see 11-tool-registry.md.
 
-Counts: 150 custom skills, 59 built-in skills, 209 routed in total, including omni-skill-router itself.
+Counts: 182 custom skills, 59 built-in skills, 241 routed in total, including omni-skill-router itself.
 
-## Web design, motion and frontend (01-web-design.md) — 39 skills
+## Web design, motion and frontend (01-web-design.md) — 49 skills
 
 1. anime-js
 2. apple-design
@@ -47,8 +47,18 @@ Counts: 150 custom skills, 59 built-in skills, 209 routed in total, including om
 37. webapp-testing
 38. webcraft-atelier
 39. website-micro-interactions
+40. claude-design-skills
+41. motion-dev-animations
+42. higgsfield-websites
+43. realistic-graphics-effects-15
+44. directed-animation
+45. details-so-design-references
+46. smooothy-slider-motion
+47. osmo-supply-interactions
+48. annnimate-gsap-components
+49. maxibestof-color-palettes
 
-## Premium video and media (02-video-media.md, 09-premium-video-system.md) — 43 skills
+## Premium video and media (02-video-media.md, 09-premium-video-system.md) — 63 skills
 
 1. agnes-video
 2. arena-ai
@@ -94,7 +104,28 @@ Counts: 150 custom skills, 59 built-in skills, 209 routed in total, including om
 42. youtube-full
 43. yt-dlp
 
-## AI agents, research and automation (03-ai-agents.md) — 48 skills
+44. higgsfield-brandkit
+45. higgsfield-marketplace-cards
+46. higgsfield-product-photoshoot
+47. higgsfield-soul-id
+48. higgsfield-video-explainer
+49. seedance2-skill
+50. pixelfx
+51. manim-explainer
+52. librosa-beat-sync
+53. video-shotcraft
+54. react-three-rapier
+55. blender-mcp
+56. wan22-video
+57. comfyui
+58. moviepy
+59. losslesscut
+60. whisperx
+61. fish-speech
+62. chatterbox-tts
+63. audiocraft
+
+## AI agents, research and automation (03-ai-agents.md) — 49 skills
 
 1. agency-agents
 2. agent-reach
@@ -144,8 +175,9 @@ Counts: 150 custom skills, 59 built-in skills, 209 routed in total, including om
 46. usage-limit-reducer
 47. using-superpowers
 48. wide-research
+49. premium-skill-set-composer — after routing, compose the exact multi-skill set (one owner per role) for video/image/poster/3D/website work; run its scripts/compose.py
 
-## Content, growth, documents and life operations (04-content-growth.md) — 52 skills
+## Content, growth, documents and life operations (04-content-growth.md) — 53 skills
 
 1. advertising-campaigns
 2. business-brief
@@ -199,6 +231,7 @@ Counts: 150 custom skills, 59 built-in skills, 209 routed in total, including om
 50. wearables-comms
 51. workout-planning
 52. xlsx
+53. qr_art_check
 
 ## Trading analysis, games and code quality (05-trading-code.md) — 27 skills
 
@@ -230,4 +263,4 @@ Counts: 150 custom skills, 59 built-in skills, 209 routed in total, including om
 26. trader-scanner
 27. trader-timemachine
 
-Total routed skills: 209.
+Total routed skills: 241.

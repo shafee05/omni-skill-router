@@ -17,3 +17,9 @@ Verify: screenshot full pages at phone, tablet and desktop widths, including sta
 Colour: pick one locked system from 10-colour-systems.md and hold it across page, thumbnail and social surfaces. Premium gate: depth, shadow, light and reflection are computed, type is crisp, one accent means action, and the result is screenshot-verified on a real phone width before approval. Preview first for redesigns: actual screenshot, owner approval, then deploy.
 
 Detailed skill: Webcraft Atelier, https://github.com/shafee05/skill-webcraft-atelier
+
+- claude-design-skills (23 subskills router), motion-dev-animations (Motion.dev springs/gestures/scroll), higgsfield-websites (playable sites/assets). House minimal-premium/easing/physics/preview rules override.
+
+- realistic-graphics-effects-15 (22 Dec 2026, reels DhOL7zZJbC- + DhIPxRWJhU2): ONE realistic standard, 60 distinct keywords — surface/light 15 + city/architecture 15 + scenery 30 new (market square, gable roof, dormer, bay window, arcade, loggia, tram stop, catenary lighting, stepped cascade, wildlife pond, drift/layered planting, brick offset, mortar width, clear coat, contact shadows, AO, foam wake, impact ripples, splash crown, volumetric lighting, cloud shadows), overlap map. Geometry first, one keyword/pass. Any flat/toy/boxy/basic 3D scene or city routes here before rebuild.
+
+- Reel DhPogDXqLMW five (22 Dec 2026): details-so-design-references (section reference remix), smooothy-slider-motion (damped infinite slider physics), osmo-supply-interactions (mega nav/page/section transitions), annnimate-gsap-components (React/Vue/HTML GSAP families), maxibestof-color-palettes (real-site palette/font direction). Paid libraries technique-only, never extract/repackage code; house easing/18UX/preview override.

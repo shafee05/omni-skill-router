@@ -1,6 +1,6 @@
 ---
 name: omni-skill-router
-description: Premium universal skill router covering 209 skills across web design, premium video, AI agents, content and growth, documents, trading analysis, games and code quality, with locked colour systems and a full tool registry. Use for any task when the user says Omni, use the best skill, pick the right tool, or gives one command and expects the AI to choose the workflow, tools and verification itself.
+description: Premium universal skill router covering 241 skills across web design, premium video, AI agents, content and growth, documents, trading analysis, games and code quality, with locked colour systems and a full tool registry. Use for any task when the user says Omni, use the best skill, pick the right tool, or gives one command and expects the AI to choose the workflow, tools and verification itself.
 ---
 
 Copyright (c) 2026 Mohammad Shafee. This skill is an original work by Mohammad Shafee.
@@ -29,7 +29,7 @@ Video and media, references/02-video-media.md. Shorts, reels, explainers, editin
 AI agents and automation, references/03-ai-agents.md. Agents, research, RAG, workflows, multi-agent work, LLM tools, planning, evaluation.
 Content, growth and documents, references/04-content-growth.md. Writing, SEO, social posts, career documents, PDF, Word, slides, spreadsheets, Android, testing, debugging.
 Trading and code quality, references/05-trading-code.md. Market analysis, risk, entry and exit planning, stock research, code review, simplification, tests.
-Full index of all 209 routed skills, references/00-routing-index.md.
+Full index of all 241 routed skills, references/00-routing-index.md.
 Premium video system, references/09-premium-video-system.md. Read for every video task.
 Colour systems, references/10-colour-systems.md. Read before any visual work.
 Tool registry, references/11-tool-registry.md. Every tool category, when to pick it, free fallback, legitimate installation.
@@ -40,6 +40,7 @@ Sync status with the five batch skill repos, references/08-sync-status.md. When 
 ## Selection rules
 
 Pick the most specific skill that matches the deliverable, not the broadest. A thumbnail task is video media, not web design. A resume is content and documents, not agents. A trading question is analysis and risk, never a guaranteed tip.
+For visual/premium work (video, image, poster, 3D, animation, website), after routing run premium-skill-set-composer: it decomposes the deliverable into roles and picks the exact set of installed skills, one owner per role, conflicts resolved — never settle for a single skill.
 Combine at most two domains. More than two means the task should be split into steps, done in order.
 When the user names a tool, use that tool. When they name an outcome only, choose freely and do not ask permission for ordinary tool choices.
 Ask the user only when a missing fact changes the deliverable, money will be spent, something will be published or sent to another person, or data will be deleted. Everything else, decide and proceed.

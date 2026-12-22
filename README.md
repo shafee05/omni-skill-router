@@ -2,7 +2,7 @@
 
 One universal skill. One command. Your AI selects the best skill and tools itself, builds the thing, verifies it, and reports the result.
 
-By **Mohammad Shafee**. Covers 209 routed skills, 150 custom and 59 built-in, across five domains: web design, motion and frontend; premium video and media; AI agents, research and automation; content, growth, documents and life operations; trading analysis, games and code quality. Includes the premium video system, every locked colour system and the full tool registry, so one command produces professional, premium work, never basic output.
+By **Mohammad Shafee**. Covers 241 routed skills, 182 custom and 59 built-in, across five domains: web design, motion and frontend; premium video and media; AI agents, research and automation; content, growth, documents and life operations; trading analysis, games and code quality. Includes the premium video system, every locked colour system and the full tool registry, so one command produces professional, premium work, never basic output.
 
 ## Use it
 
@@ -36,7 +36,7 @@ Any other AI (ChatGPT, Gemini, Copilot and similar): paste the contents of SKILL
 ## What is inside
 
 - SKILL.md: the router. Classification, selection rules, safety rules, quality bar.
-- references/00-routing-index.md: all 209 skills mapped to their domain, inventoried 20 Dec 2026.
+- references/00-routing-index.md: all 241 skills mapped to their domain, inventoried 20 Dec 2026.
 - references/01-web-design.md: websites, UI, motion, 3D, React, deployment.
 - references/02-video-media.md: shorts, reels, explainers, thumbnails, voice, captions.
 - references/03-ai-agents.md: agents, research, RAG, workflows, evaluation.
@@ -55,6 +55,18 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 
 ## Version
 
+2.6.1, 22 December 2026. rea-video upgraded to millisecond edit-audit + original-only rebuild (reel DhKGi1QIbsd); 241 routed, count unchanged. Local update, GitHub push pending.
+
+2.6.0, 22 December 2026. Added reel DhPogDXqLMW five named website-design skills: details-so-design-references, smooothy-slider-motion, osmo-supply-interactions, annnimate-gsap-components, maxibestof-color-palettes; 241 routed. Paid libraries technique-only, no code extracted. Local update, GitHub push pending.
+
+2.5.0, 22 December 2026. Added premium-skill-set-composer (exact multi-skill set per task, one owner per role, composer script + self-test), directed-animation and qr_art_check; 236 routed. Local update, GitHub push pending.
+
+2.3.0, 22 December 2026. Added realistic-graphics-effects-15 (reel DhOL7zZJbC-, 15 named effects, game + video realistic standard); 225 routed.
+2.3.1, 22 December 2026. Merged reel DhIPxRWJhU2 city/architecture 15 into realistic-graphics-effects-15: one 30-keyword standard, overlap map; 225 routed.
+2.3.2, 22 December 2026. Merged reel DhM22GmvLyH scenery 34 exact terms (30 new distinct) into realistic-graphics-effects-15: one 60-keyword standard; 225 routed.
+
+2.2.0, 21 December 2026. Added video-studio-7 skills pixelfx/manim-explainer/librosa-beat-sync/video-shotcraft/react-three-rapier/blender-mcp; 224 routed.
+2.1.0, 21 December 2026. Added claude-design-skills (23 subskills), motion-dev-animations, 6 missing Higgsfield skills, seedance2-skill; 224 routed, no regression.
 2.0.0, 20 December 2026. Premium universal router: all 209 current skills routed by name, premium video system, locked colour systems and full tool registry added, domain summaries raised to premium standard. Reconciles live v1.3.2 with local web audit enhancements and typography routing, no regression.
 1.3.2, 19 December 2026. Added explainer-video-templates, total 123.
 1.3.1, 18 December 2026. Added reel-studio-kit, total 122.
@@ -75,3 +87,4 @@ GitHub: https://github.com/shafee05
 ## Licence
 
 Copyright (c) 2026 Mohammad Shafee. All rights reserved. Personal install and use with any AI is permitted. Copying, modifying, redistributing or commercial use needs prior written permission. See LICENSE.
+2.4.0, 22 December 2026. AI film studio 13 carousel DhNphCDkc8k: 5 already routed (hyperframes, manim-explainer, blender-mcp, threejs-skills, ffmpeg), added wan22-video, comfyui, moviepy, losslesscut, whisperx, fish-speech, chatterbox-tts, audiocraft; 233 routed.
