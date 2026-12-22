@@ -61,7 +61,7 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 
 2.6.0, 22 December 2026. Added reel DhPogDXqLMW five named website-design skills: details-so-design-references, smooothy-slider-motion, osmo-supply-interactions, annnimate-gsap-components, maxibestof-color-palettes; 241 routed. Paid libraries technique-only, no code extracted. Local update, GitHub push pending.
 
-2.5.0, 22 December 2026. Added premium-skill-set-composer (exact multi-skill set per task, one owner per role, composer script + self-test), directed-animation and qr_art_check; 236 routed. Local update, GitHub push pending.
+2.5.0, 22 December 2026. Added premium-skill-set-composer (exact multi-skill set per task, one owner per role, composer script + self-test), directed-animation and qr_art_check; 236 routed.
 
 2.3.0, 22 December 2026. Added realistic-graphics-effects-15 (reel DhOL7zZJbC-, 15 named effects, game + video realistic standard); 225 routed.
 2.3.1, 22 December 2026. Merged reel DhIPxRWJhU2 city/architecture 15 into realistic-graphics-effects-15: one 30-keyword standard, overlap map; 225 routed.
