@@ -4,7 +4,7 @@ One universal skill. One command. Your AI selects the best skill and tools itsel
 
 By **Mohammad Shafee**. Covers 241 routed skills, 182 custom and 59 built-in, across five domains: web design, motion and frontend; premium video and media; AI agents, research and automation; content, growth, documents and life operations; trading analysis, games and code quality. Includes the premium video system, every locked colour system and the full tool registry, so one command produces professional, premium work, never basic output.
 
-Pairs with [Rolemesh](https://github.com/shafee05/rolemesh): Omni routes the task, Composer builds the exact multi-skill set.
+Pairs with [Rolemesh](https://github.com/shafee05/rolemesh): Omni routes the task, Rolemesh builds the exact multi-skill set.
 
 ## Use it
 
@@ -24,14 +24,7 @@ The word Omni is optional. The router classifies the task, reads only the matchi
 
 Works with any AI because it is plain Markdown with standard skill frontmatter, no dependencies and no tool-specific commands.
 
-Skills-folder tools (Claude Code, Cursor, Windsurf and similar):
-
-```bash
-git clone https://github.com/shafee05/omni-skill-router.git
-cp -r omni-skill-router ~/.claude/skills/omni-skill-router
-```
-
-Adjust the destination to your tool's skills folder. Or download the ZIP from GitHub, unzip it, and place the folder in the skills directory.
+Skills-folder tools (Claude Code, Cursor, Windsurf and similar): get the ZIP from this repository's GitHub page using your browser, unzip it, and place the folder in your tool's skills directory yourself. This skill contains Markdown guidance only, no executable code, and it never installs anything on its own.
 
 Any other AI (ChatGPT, Gemini, Copilot and similar): paste the contents of SKILL.md into the system prompt, custom instructions or project knowledge, and add the reference file for the domain you need.
 
@@ -49,13 +42,19 @@ Any other AI (ChatGPT, Gemini, Copilot and similar): paste the contents of SKILL
 - references/08-sync-status.md: which batch skill repos are live, and the rule that this router updates with every batch upload.
 - references/09-premium-video-system.md: the full premium video pipeline, reference analysis to quality gate.
 - references/10-colour-systems.md: every locked colour system with hex guidance and palette rules.
-- references/11-tool-registry.md: every tool category, when the router picks it, free fallbacks, legitimate installation.
+- references/11-tool-registry.md: every tool category, when the router picks it, free fallbacks, official sources, permission-first setup.
+
+## Safety
+
+Guidance text only, no executable code. Read-only by default. Installing, downloading, running code, uploading, publishing, posting, sending, deleting or spending each need your explicit approval for that exact action. Third-party tools are suggested from official sources only and installed by you. Never share passwords or codes in chat; use official sign-in or a secure vault. Platform rules and licences are respected.
 
 ## Rules built in
 
-Original work only, no copied text, code or media. No secrets in files or repos. No fake numbers or proof. Sample data is labelled. Financial content is analysis with risk, never a guaranteed tip. Publishing, sending, spending and deleting need the user's explicit ask.
+Original work only, no copied text, code or media. No secrets in files or repos. No fake numbers or proof. Sample data is labelled. Financial content is analysis with risk, never a guaranteed tip. Installing, downloading, running code, uploading, publishing, sending, spending and deleting need the user's explicit approval.
 
 ## Version
+
+2.6.2, 23 December 2026. Safety hardening, same function: permission-first tool setup, no executable code, no auto-install or auto-publish language, explicit Safety section. 241 routed, count unchanged.
 
 2.6.1, 22 December 2026. rea-video upgraded to millisecond edit-audit + original-only rebuild (reel DhKGi1QIbsd); 241 routed, count unchanged. Local update, GitHub push pending.
 
@@ -79,7 +78,7 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 1.0.1, 17 December 2026. Synced with Webcraft Atelier references 01-25 live.
 1.0.0, 17 December 2026. First universal router, 117 skills.
 
-Honest scope: Omni gives the complete routing, standards, colour systems and workflows in original words. Third-party skills and tools named in the index and registry are installed from their official sources under their own licences; accounts, quotas and paid plans are the installer's own. Output quality depends on the AI and tools used, so identical results are not promised.
+Honest scope: Omni gives the complete routing, standards, colour systems and workflows in original words. Third-party skills and tools named in the index and registry are suggested from their official sources and installed by the user only after approval under their own licences; accounts, quotas and paid plans are the installer's own. Output quality depends on the AI and tools used, so identical results are not promised.
 
 ## Author
 
