@@ -12,7 +12,7 @@ Trading and code quality: Traderlab Quant scheduled 6-12 Feb 2027. Until live, r
 
 Version history: v1.0.0 117 skills 17 Dec 2026; v1.1.0 minimal-premium-animations-50; v1.2.0 skill-spector; v1.2.1 Webcraft complete; v1.3.0 gsap-official and motion-explainer-reels, 121; v1.3.1 reel-studio-kit, 122; v1.3.2 explainer-video-templates, 123, live 19 Dec 2026; v2.0.0 premium universal router, 209 skills, colour systems and tool registry, 20 Dec 2026.
 
-Update rule: after each batch upload day or new skill learned, refresh this file, fold new rules into the domain summary, bump the README version, install-test, upload to https://github.com/shafee05/omni-skill-router the same day and verify live. Never claim a batch is live before its repo is verified, and never downgrade live content when reconciling local work.
+Update rule: after each batch upload day or new skill learned, refresh this file, fold new rules into the domain summary, bump the README version, test locally, and prepare the update for https://github.com/shafee05/omni-skill-router. Upload only on the owner's explicit approval, then verify live. Never claim a batch is live before its repo is verified, and never downgrade live content when reconciling local work.
 
 v2.1.0 21 Dec 2026: +9 routed (218): claude-design-skills, motion-dev-animations, higgsfield-brandkit/marketplace-cards/product-photoshoot/soul-id/video-explainer/websites, seedance2-skill. Pushed live 22 Dec 2026.
 v2.2.0 21 Dec 2026: +6 routed (224): pixelfx, manim-explainer, librosa-beat-sync, video-shotcraft, react-three-rapier, blender-mcp (reel DhCkdKUB5n7; lemo-opuscar already routed). Pushed live 22 Dec 2026.
