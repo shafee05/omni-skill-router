@@ -27,3 +27,5 @@ v2.6.0 22 Dec 2026: +5 routed (241) reel DhPogDXqLMW details-so/smooothy/osmo/an
 v2.6.1 22 Dec 2026: rea-video upgraded (reel DhKGi1QIbsd) — ms audit workflow, schemas, deterministic ffmpeg audit script, character-interaction recreation rules; wired into 02-video-media.md. Count unchanged 241. Local, GitHub push pending parent.
 
 v2.6.3 26 Dec 2026: Reelforge Studio Day 1 live, references 01-10, https://github.com/shafee05/skill-reelforge-studio (commits ffc28ba, 6b75530); video rules folded into 02-video-media.md. Count unchanged 241.
+
+v2.7.0 27 Dec 2026: inventory audit, 258 routed (199 custom + 59 built-in), 17 added, Reelforge Day 1 live confirmed. Local, GitHub upload pending approval.

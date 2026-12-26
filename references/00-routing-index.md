@@ -2,11 +2,13 @@
 
 Copyright (c) 2026 Mohammad Shafee.
 
-Inventoried 20 Dec 2026 from the installed custom and built-in skill folders. Every skill present is routed by name below. Routing is by deliverable: pick the most specific skill, read its domain reference, and follow the premium quality gate in SKILL.md. Skill names are listed for routing only; third-party skill text, code and assets are not reproduced here and remain under their owners' licences. Install third-party skills and tools from their official sources; see 11-tool-registry.md.
+Inventoried 27 Dec 2026 from the installed custom and built-in skill folders. Every skill present is routed by name below. Routing is by deliverable: pick the most specific skill, read its domain reference, and follow the premium quality gate in SKILL.md. Skill names are listed for routing only; third-party skill text, code and assets are not reproduced here and remain under their owners' licences. Install third-party skills and tools from their official sources; see 11-tool-registry.md.
 
-Counts: 182 custom skills, 59 built-in skills, 241 routed in total, including omni-skill-router itself.
+Precedence: when similar skills match, pick the ONE primary best in 12-best-of-similar.md; others are fallback/support only.
 
-## Web design, motion and frontend (01-web-design.md) — 49 skills
+Counts: 199 custom skills, 59 built-in skills, 258 routed in total, including omni-skill-router itself.
+
+## Web design, motion and frontend (01-web-design.md) — 53 skills
 
 1. anime-js
 2. apple-design
@@ -57,8 +59,12 @@ Counts: 182 custom skills, 59 built-in skills, 241 routed in total, including om
 47. osmo-supply-interactions
 48. annnimate-gsap-components
 49. maxibestof-color-palettes
+50. 3d-animator-lite
+51. pixelforge-vfx
+52. prelaunch-security-audit
+53. shipshape-32
 
-## Premium video and media (02-video-media.md, 09-premium-video-system.md) — 63 skills
+## Premium video and media (02-video-media.md, 09-premium-video-system.md) — 74 skills
 
 1. agnes-video
 2. arena-ai
@@ -124,6 +130,17 @@ Counts: 182 custom skills, 59 built-in skills, 241 routed in total, including om
 61. fish-speech
 62. chatterbox-tts
 63. audiocraft
+64. auto-editor
+65. castlock-sixty
+66. faster-whisper
+67. orbital-codex-motion
+68. piper-tts
+69. reelforge-studio
+70. remotion-skills
+71. stage-type-motion
+72. xafam-flow-character-story
+73. xafam-viral-hooks
+74. xafam-youtube-helper
 
 ## AI agents, research and automation (03-ai-agents.md) — 49 skills
 
@@ -175,9 +192,9 @@ Counts: 182 custom skills, 59 built-in skills, 241 routed in total, including om
 46. usage-limit-reducer
 47. using-superpowers
 48. wide-research
-49. rolemesh — after routing, compose the exact multi-skill set (one owner per role) for video/image/poster/3D/website work; run its scripts/compose.py
+49. rolemesh — after routing, compose the exact multi-skill set (one owner per role) for video/image/poster/3D/website work; apply its references/selection-rules.md, Markdown only, no code
 
-## Content, growth, documents and life operations (04-content-growth.md) — 53 skills
+## Content, growth, documents and life operations (04-content-growth.md) — 55 skills
 
 1. advertising-campaigns
 2. business-brief
@@ -232,6 +249,8 @@ Counts: 182 custom skills, 59 built-in skills, 241 routed in total, including om
 51. workout-planning
 52. xlsx
 53. qr_art_check
+54. interview_training_flow
+55. mirrorline
 
 ## Trading analysis, games and code quality (05-trading-code.md) — 27 skills
 
@@ -263,4 +282,4 @@ Counts: 182 custom skills, 59 built-in skills, 241 routed in total, including om
 26. trader-scanner
 27. trader-timemachine
 
-Total routed skills: 241.
+Total routed skills: 258.
