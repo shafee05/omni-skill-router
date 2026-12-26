@@ -54,6 +54,8 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 
 ## Version
 
+2.6.3, 26 December 2026. Reelforge Studio Day 1 live (https://github.com/shafee05/skill-reelforge-studio, references 01-10 verified); sync status and video domain summary updated. 241 routed, count unchanged.
+
 2.6.2, 23 December 2026. Safety hardening, same function: permission-first tool setup, no executable code, no auto-install or auto-publish language, explicit Safety section. 241 routed, count unchanged.
 
 2.6.1, 22 December 2026. rea-video upgraded to millisecond edit-audit + original-only rebuild (reel DhKGi1QIbsd); 241 routed, count unchanged. Local update, GitHub push pending.
