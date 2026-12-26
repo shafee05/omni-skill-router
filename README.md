@@ -2,7 +2,7 @@
 
 One universal skill. One command. Your AI selects the best skill and tools itself, builds the thing, verifies it, and reports the result.
 
-By **Mohammad Shafee**. Covers 241 routed skills, 182 custom and 59 built-in, across five domains: web design, motion and frontend; premium video and media; AI agents, research and automation; content, growth, documents and life operations; trading analysis, games and code quality. Includes the premium video system, every locked colour system and the full tool registry, so one command produces professional, premium work, never basic output.
+By **Mohammad Shafee**. Covers 258 routed skills, 199 custom and 59 built-in, across five domains: web design, motion and frontend; premium video and media; AI agents, research and automation; content, growth, documents and life operations; trading analysis, games and code quality. Includes the premium video system, every locked colour system and the full tool registry, so one command produces professional, premium work, never basic output.
 
 Pairs with [Rolemesh](https://github.com/shafee05/rolemesh): Omni routes the task, Rolemesh builds the exact multi-skill set.
 
@@ -31,7 +31,8 @@ Any other AI (ChatGPT, Gemini, Copilot and similar): paste the contents of SKILL
 ## What is inside
 
 - SKILL.md: the router. Classification, selection rules, safety rules, quality bar.
-- references/00-routing-index.md: all 241 skills mapped to their domain, inventoried 20 Dec 2026.
+- references/12-best-of-similar.md: one primary best per overlapping skill group, fallback rules.
+- references/00-routing-index.md: all 258 skills mapped to their domain, inventoried 27 Dec 2026.
 - references/01-web-design.md: websites, UI, motion, 3D, React, deployment.
 - references/02-video-media.md: shorts, reels, explainers, thumbnails, voice, captions.
 - references/03-ai-agents.md: agents, research, RAG, workflows, evaluation.
@@ -53,6 +54,8 @@ Guidance text only, no executable code. Read-only by default. Installing, downlo
 Original work only, no copied text, code or media. No secrets in files or repos. No fake numbers or proof. Sample data is labelled. Financial content is analysis with risk, never a guaranteed tip. Installing, downloading, running code, uploading, publishing, sending, spending and deleting need the user's explicit approval.
 
 ## Version
+
+2.8.0, 27 December 2026. Best-of-similar precedence added (references/12-best-of-similar.md): one primary best per overlapping group, fallbacks only on failure, narrow specialty or user naming. Previous 2.7.0 full inventory audit: 258 installed skills routed (199 custom, 59 built-in), 17 added since 241, stale compose.py reference removed. Local, GitHub upload pending approval.
 
 2.6.3, 26 December 2026. Reelforge Studio Day 1 live (https://github.com/shafee05/skill-reelforge-studio, references 01-10 verified); sync status and video domain summary updated. 241 routed, count unchanged.
 
