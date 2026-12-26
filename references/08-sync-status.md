@@ -5,7 +5,7 @@ Copyright (c) 2026 Mohammad Shafee.
 This router updates every time a batch skill repo is uploaded or improved, and whenever new skills are learned, so the universal skill always matches the detailed skills behind it.
 
 Web design and frontend: COMPLETE. Webcraft Atelier live at https://github.com/shafee05/skill-webcraft-atelier, references 01-25 polished and verified 18 Dec 2026, web audit enhancements folded into 01-web-design.md.
-Video and media: Reelforge Studio scheduled 26 Dec 2026 to 1 Jan 2027. Until live, route with 02-video-media.md and 09-premium-video-system.md.
+Video and media: Reelforge Studio IN PROGRESS, live at https://github.com/shafee05/skill-reelforge-studio — Day 1 done 26 Dec 2026: SKILL.md, README, LICENSE and references 01-10 (story/hook, script/beats, character lock, generation prompts, explainers, faceless shorts, voice/audio, captions, editing/assembly, thumbnails/titles) uploaded and verified live (commits ffc28ba, 6b75530). Build week 26 Dec 2026 to 1 Jan 2027; route with 02-video-media.md and 09-premium-video-system.md until complete.
 AI agents and automation: Agentcore Nexus scheduled 9-15 Jan 2027. Until live, route with 03-ai-agents.md.
 Content, growth and documents: Growthkit Compass scheduled 23-29 Jan 2027. Until live, route with 04-content-growth.md.
 Trading and code quality: Traderlab Quant scheduled 6-12 Feb 2027. Until live, route with 05-trading-code.md.
@@ -25,3 +25,5 @@ v2.5.0 22 Dec 2026: +3 routed (236): rolemesh, directed-animation, qr_art_check.
 v2.6.0 22 Dec 2026: +5 routed (241) reel DhPogDXqLMW details-so/smooothy/osmo/annnimate/maxibestof named skills. Local, GitHub push pending parent.
 
 v2.6.1 22 Dec 2026: rea-video upgraded (reel DhKGi1QIbsd) — ms audit workflow, schemas, deterministic ffmpeg audit script, character-interaction recreation rules; wired into 02-video-media.md. Count unchanged 241. Local, GitHub push pending parent.
+
+v2.6.3 26 Dec 2026: Reelforge Studio Day 1 live, references 01-10, https://github.com/shafee05/skill-reelforge-studio (commits ffc28ba, 6b75530); video rules folded into 02-video-media.md. Count unchanged 241.
