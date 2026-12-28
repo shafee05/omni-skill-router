@@ -55,6 +55,8 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 
 ## Version
 
+2.8.2, 28 December 2026. Reelforge Studio Day 3 live (https://github.com/shafee05/skill-reelforge-studio, references 14-16 long-form, series continuity and motion verified, commits 88c5b9a, b7f147e); sync status and video domain summary updated. 258 routed, count unchanged.
+
 2.8.1, 27 December 2026. Reelforge Studio Day 2 live (https://github.com/shafee05/skill-reelforge-studio, references 11-13 publishing, analytics and rights verified, commits 92c9682, a619395); sync status and video domain summary updated. 258 routed, count unchanged.
 
 2.8.0, 27 December 2026. Best-of-similar precedence added (references/12-best-of-similar.md): one primary best per overlapping group, fallbacks only on failure, narrow specialty or user naming. Previous 2.7.0 full inventory audit: 258 installed skills routed (199 custom, 59 built-in), 17 added since 241, stale compose.py reference removed.
