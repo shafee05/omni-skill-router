@@ -55,6 +55,8 @@ Original work only, no copied text, code or media. No secrets in files or repos.
 
 ## Version
 
+2.8.5, 31 December 2026. Reelforge Studio Day 6 live (https://github.com/shafee05/skill-reelforge-studio, references 23-25 monetization, archive and troubleshooting verified, commits 14da494, ae19d82); sync status and video domain summary updated. 258 routed, count unchanged.
+
 2.8.4, 30 December 2026. Reelforge Studio Day 5 live (https://github.com/shafee05/skill-reelforge-studio, references 20-22 audience, repurposing and accessibility verified, commits b04371d, c5252a3); sync status and video domain summary updated. 258 routed, count unchanged.
 
 2.8.3, 29 December 2026. Reelforge Studio Day 4 live (https://github.com/shafee05/skill-reelforge-studio, references 17-19 generation tools, quality gate and workflow verified, commits eb2b6d4, 326d4b4); sync status and video domain summary updated. 258 routed, count unchanged.
